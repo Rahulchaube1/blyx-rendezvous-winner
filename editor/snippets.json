@@ -1,0 +1,12 @@
+{
+  "rendezvous_winner": {
+    "prefix": "rendezvous_winner",
+    "body": "rendezvous_winner(${1:scores}, ${2:available})",
+    "description": "Rendezvous Winner \u00b7 Choose an available replica from precomputed rendezvous hash scores, resolving ties by lowest index. Positive flags indicate available replicas."
+  },
+  "Import rendezvous_winner": {
+    "prefix": "use_rendezvous_winner",
+    "body": "use vendor::rendezvous_winner::rendezvous_winner;",
+    "description": "Import the installed Rendezvous Winner module"
+  }
+}
