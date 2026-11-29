@@ -6,6 +6,9 @@ Choose an available replica from precomputed rendezvous hash scores, resolving t
 
 Systems, queues and reliability · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-rendezvous-winner](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-rendezvous-winner.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-rendezvous-winner)
+
 ## Function
 
 ```blyx
